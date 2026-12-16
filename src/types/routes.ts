@@ -1,0 +1,16 @@
+export type PageRoute =
+  | 'home'
+  | 'projects'
+  | 'gallery'
+  | 'contact'
+  | 'birthday'
+  | 'bestfriend'
+  | 'anniversary'
+  | 'proposal'
+  | 'apology'
+  | 'photopuzzle'
+  | 'girlfriend'
+  | 'wedding'
+  | 'wedding-rickshaw'
+  | 'wedding-old-dhaka'
+  | 'eid';

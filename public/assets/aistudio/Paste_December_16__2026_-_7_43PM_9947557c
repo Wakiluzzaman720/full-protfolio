@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>নিমন্ত্রণ — পুরান ঢাকা ওয়েডিং ইনভাইটেশন</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Bengali Calligraphy & Classic Serif -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Galada&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tone.js for subtle festive melody -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+    <style>
+        :root {
+            --paper-bg: #fdf5e6;
+            --terracotta: #b84a39;
+            --terracotta-dark: #8c3224;
+            --marigold: #f59e0b;
+            --marigold-deep: #d97706;
+            --wall-cream: #f8eedc;
+            --wall-pink: #f4dcd6;
+            --wall-mint: #e3ece4;
+            --brick-red: #c96b59;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: var(--paper-bg);
+            color: #4a2c2a;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        .font-calligraphy {
+            font-family: 'Galada', cursive;
+        }
+
+        .font-serif-bn {
+            font-family: 'Noto Serif Bengali', serif;
+        }
+
+        /* Watercolor Paper Texture Overlay */
+        .paper-texture {
+            background-image: radial-gradient(rgba(184, 74, 57, 0.06) 1px, transparent 0),
+                              radial-gradient(rgba(217, 119, 6, 0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+            background-position: 0 0, 12px 12px;
+        }
+
+        /* Gentle Swaying Animation for Marigolds & Hanging Frames */
+        @keyframes sway {
+            0%, 100% { transform: rotate(-1.5deg); }
+            50% { transform: rotate(1.5deg); }
+        }
+        .animate-sway {
+            transform-origin: top center;
+            animation: sway 4s ease-in-out infinite;
+        }
+
+        /* Steam animation for Tea Stall */
+        @keyframes steamRise {
+            0% { transform: translateY(0) scale(0.8); opacity: 0.7; }
+            100% { transform: translateY(-22px) scale(1.3); opacity: 0; }
+        }
+        .steam-1 { animation: steamRise 2.2s infinite ease-out; }
+        .steam-2 { animation: steamRise 2.2s infinite ease-out 0.7s; }
+        .steam-3 { animation: steamRise 2.2s infinite ease-out 1.4s; }
+
+        /* Fluttering Uttoriyo / Saree Anchla */
+        @keyframes flutter {
+            0%, 100% { transform: skewY(0deg) scaleX(1); }
+            50% { transform: skewY(-3deg) scaleX(1.04); }
+        }
+        .animate-flutter {
+            transform-origin: left center;
+            animation: flutter 1.2s ease-in-out infinite;
+        }
+
+        /* Bounce subtle for pedaling */
+        @keyframes pedalBounce {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-2.5px); }
+        }
+        .couple-bobbing {
+            animation: pedalBounce 0.6s ease-in-out infinite;
+        }
+
+        /* Brick Road Pattern */
+        .brick-road {
+            background-color: #d67a68;
+            background-image: 
+                linear-gradient(335deg, rgba(140, 50, 36, 0.25) 23px, transparent 23px),
+                linear-gradient(155deg, rgba(140, 50, 36, 0.25) 23px, transparent 23px),
+                linear-gradient(335deg, rgba(140, 50, 36, 0.25) 23px, transparent 23px),
+                linear-gradient(155deg, rgba(140, 50, 36, 0.25) 23px, transparent 23px);
+            background-size: 58px 28px;
+            background-position: 0px 2px, 4px 15px, 29px 15px, 34px 2px;
+            border-top: 5px solid #a84938;
+        }
+
+        /* Hide scrollbars cleanly in preview mode */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Custom Form Input Styling */
+        .bn-input {
+            width: 100%;
+            background-color: #fffaf2;
+            border: 1.5px solid #e2c6a8;
+            border-radius: 12px;
+            padding: 10px 14px;
+            color: #4a2c2a;
+            transition: all 0.2s ease;
+        }
+        .bn-input:focus {
+            outline: none;
+            border-color: #b84a39;
+            box-shadow: 0 0 0 3px rgba(184, 74, 57, 0.15);
+            background-color: #ffffff;
+        }
+
+        /* Scene Card Styling */
+        .scene-panel {
+            width: 100vw;
+            max-width: 540px;
+            min-width: 100vw;
+            height: 100%;
+            flex-shrink: 0;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            box-sizing: border-box;
+            border-right: 2px dashed rgba(184, 74, 57, 0.15);
+        }
+
+        @media (min-width: 540px) {
+            .scene-panel {
+                min-width: 540px;
+            }
+        }
+    </style>
+</head>
+<body class="paper-texture selection:bg-amber-200 selection:text-red-900">
+
+    <!-- ===================================================================== -->
+    <!-- STEP 1: DATA INPUT FORM SCREEN (তথ্য ফর্ম)                           -->
+    <!-- ===================================================================== -->
+    <div id="form-screen" class="min-h-screen py-6 px-4 sm:px-6 lg:px-8 flex flex-col items-center justify-start">
+        <!-- Decorative Top Marigold Header -->
+        <div class="w-full max-w-2xl bg-gradient-to-b from-[#fff8ec] to-[#f9ebd2] rounded-3xl shadow-xl border-2 border-[#e5c49b] overflow-hidden">
+            
+            <!-- SVG Marigold Banner -->
+            <div class="w-full bg-[#b84a39] pt-2 pb-4 px-4 text-center relative overflow-hidden">
+                <svg class="w-full h-8 mb-1" viewBox="0 0 600 40" preserveAspectRatio="none">
+                    <path d="M0,0 Q75,38 150,0 Q225,38 300,0 Q375,38 450,0 Q525,38 600,0" fill="none" stroke="#f59e0b" stroke-width="6" stroke-dasharray="10,4"/>
+                    <circle cx="75" cy="19" r="7" fill="#fbbf24"/><circle cx="75" cy="19" r="3" fill="#d97706"/>
+                    <circle cx="225" cy="19" r="7" fill="#fbbf24"/><circle cx="225" cy="19" r="3" fill="#d97706"/>
+                    <circle cx="375" cy="19" r="7" fill="#fbbf24"/><circle cx="375" cy="19" r="3" fill="#d97706"/>
+                    <circle cx="525" cy="19" r="7" fill="#fbbf24"/><circle cx="525" cy="19" r="3" fill="#d97706"/>
+                </svg>
+                <span class="inline-block bg-amber-100 text-[#8c3224] text-xs font-bold px-3 py-1 rounded-full mb-1 tracking-wide">
+                    পুরান ঢাকা ঐতিহ্যবাহী ডিজিটাল কার্ড মেকার
+                </span>
+                <h1 class="font-calligraphy text-3xl sm:text-4xl text-amber-50 drop-shadow">নিমন্ত্রণ পত্র তৈরি করুন</h1>
+                <p class="text-amber-100/90 text-sm mt-1">নিচের তথ্যগুলো পূরণ করে আপনার বিয়ের ডিজিটাল আমন্ত্রণপত্র প্রিভিউ দেখুন</p>
+            </div>
+
+            <!-- Action Quick Bar -->
+            <div class="bg-[#f3dfc1] px-5 py-3 flex flex-wrap items-center justify-between gap-2 border-b border-[#e2c6a8]">
+                <span class="text-xs sm:text-sm font-medium text-[#6e3b2e]">✨ সহজে শুরু করতে ডেমো তথ্য ব্যবহার করতে পারেন</span>
+                <button type="button" onclick="fillDemoData()" class="bg-amber-600 hover:bg-amber-700 active:scale-95 text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl shadow transition flex items-center gap-1.5">
+                    <span>🪄</span> ডেমো তথ্য দিয়ে দেখুন
+                </button>
+            </div>
+
+            <!-- Main Form -->
+            <form id="invitation-form" onsubmit="handleFormSubmit(event)" class="p-5 sm:p-8 space-y-6">
+                
+                <!-- Section 1: Couple Info -->
+                <div class="bg-white/70 p-4 sm:p-5 rounded-2xl border border-[#ead2b7] space-y-4">
+                    <h2 class="font-serif-bn font-bold text-lg text-[#9e3626] flex items-center gap-2 border-b border-[#ead2b7] pb-2">
+                        <span>💑</span> বর ও কনের পরিচিতি
+                    </h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-semibold mb-1">বরের নাম *</label>
+                            <input type="text" id="groomName" required placeholder="যেমন: রাতিন" value="রাতিন" class="bn-input">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-1">কনের নাম *</label>
+                            <input type="text" id="brideName" required placeholder="যেমন: টুনি" value="টুনি" class="bn-input">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-semibold mb-1">মূল বিয়ের তারিখ (কাউন্টডাউনের জন্য) *</label>
+                            <input type="date" id="weddingDateISO" required class="bn-input">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-1">কার্ডে প্রদর্শিত বাংলা তারিখ *</label>
+                            <input type="text" id="weddingDateText" required placeholder="যেমন: ২২ ফেব্রুয়ারি ২০২৭" value="২২ ফেব্রুয়ারি ২০২৭" class="bn-input">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">আমন্ত্রণ বার্তা (শিরোনামের নিচে)</label>
+                        <input type="text" id="inviteHeaderNote" value="বিসমিল্লাহির রাহমানির রাহিম — আমাদের শুভ বিবাহ অনুষ্ঠানে আপনাদের সাদর আমন্ত্রণ" class="bn-input">
+                    </div>
+                </div>
+
+                <!-- Section 2: Our Story -->
+                <div class="bg-white/70 p-4 sm:p-5 rounded-2xl border border-[#ead2b7] space-y-3">
+                    <h2 class="font-serif-bn font-bold text-lg text-[#9e3626] flex items-center gap-2 border-b border-[#ead2b7] pb-2">
+                        <span>📖</span> আমাদের গল্প (দেয়ালচিত্রের জন্য)
+                    </h2>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">গল্পের প্রথম অংশ</label>
+                        <input type="text" id="storyLine1" value="প্রথম দেখা পুরান ঢাকার এক বিকেলে, চায়ের কাপে গল্প শুরু।" class="bn-input">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">গল্পের দ্বিতীয় অংশ</label>
+                        <input type="text" id="storyLine2" value="সেই থেকে একসাথে পথচলা, আজ জীবনের নতুন অধ্যায়ে পা রাখা।" class="bn-input">
+                    </div>
+                </div>
+
+                <!-- Section 3: Events Schedule -->
+                <div class="bg-white/70 p-4 sm:p-5 rounded-2xl border border-[#ead2b7] space-y-4">
+                    <h2 class="font-serif-bn font-bold text-lg text-[#9e3626] flex items-center gap-2 border-b border-[#ead2b7] pb-2">
+                        <span>🎊</span> অনুষ্ঠানের সময়সূচী
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="bg-[#fff8ee] p-3.5 rounded-xl border border-[#edd6bc]">
+                            <label class="block text-sm font-bold text-[#b84a39] mb-1">🌼 ইভেন্ট ১: গায়ে হলুদ</label>
+                            <textarea id="eventHolud" rows="2" class="bn-input text-sm">১৯ ফেব্রুয়ারি ২০২৭ | বিকাল ৪টা
+তাজমহল কমিউনিটি সেন্টার, লালবাগ, ঢাকা</textarea>
+                        </div>
+
+                        <div class="bg-[#fff8ee] p-3.5 rounded-xl border border-[#edd6bc]">
+                            <label class="block text-sm font-bold text-[#2e7d32] mb-1">🌿 ইভেন্ট ২: মেহেদি সন্ধ্যা</label>
+                            <textarea id="eventMehendi" rows="2" class="bn-input text-sm">২০ ফেব্রুয়ারি ২০২৭ | সন্ধ্যা ৬টা
+নিজ বাসভবন, ওয়ারী, পুরান ঢাকা</textarea>
+                        </div>
+
+                        <div class="bg-[#fff8ee] p-3.5 rounded-xl border border-[#edd6bc]">
+                            <label class="block text-sm font-bold text-[#8c3224] mb-1">🕌 ইভেন্ট ৩: আকদ</label>
+                            <textarea id="eventAkd" rows="2" class="bn-input text-sm">২১ ফেব্রুয়ারি ২০২৭ | বাদ আসর
+তারা মসজিদ সংলগ্ন কনভেনশন হল</textarea>
+                        </div>
+
+                        <div class="bg-[#fff8ee] p-3.5 rounded-xl border border-[#edd6bc]">
+                            <label class="block text-sm font-bold text-[#b45309] mb-1">🥂 ইভেন্ট ৪: রিসেপশন / বৌভাত</label>
+                            <textarea id="eventReception" rows="2" class="bn-input text-sm">২২ ফেব্রুয়ারি ২০২৭ | সন্ধ্যা ৭টা
+সেনাকুঞ্জ কনভেনশন হল, ঢাকা</textarea>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold mb-1">☕ বিশেষ আপ্যায়ন (চা-ওয়ালা কর্নার বার্তা)</label>
+                        <input type="text" id="teaNote" value="গরম মালাই চা ও পুরান ঢাকার ঐতিহ্যবাহী বাকরখানি নিয়ে অপেক্ষায় আছি!" class="bn-input">
+                    </div>
+                </div>
+
+                <!-- Section 4: Photo Uploads -->
+                <div class="bg-white/70 p-4 sm:p-5 rounded-2xl border border-[#ead2b7] space-y-3">
+                    <h2 class="font-serif-bn font-bold text-lg text-[#9e3626] flex items-center gap-2 border-b border-[#ead2b7] pb-2">
+                        <span>📸</span> আমাদের ছবি (ফটো স্টুডিও গ্যালারির জন্য - ঐচ্ছিক)
+                    </h2>
+                    <p class="text-xs text-[#7a5248]">ছবি আপলোড না করলে সুন্দর ভিন্টেজ ইলাস্ট্রেশন ফ্রেম স্বয়ংক্রিয়ভাবে দেখাবে।</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <label class="cursor-pointer bg-[#fff8ee] hover:bg-amber-50 border-2 border-dashed border-[#d9b38c] rounded-xl p-3 text-center flex flex-col items-center justify-center transition">
+                            <span class="text-xl mb-1">🖼️</span>
+                            <span class="text-xs font-semibold text-[#8c3224]" id="photoLabel1">ছবি ১ নির্বাচন করুন</span>
+                            <input type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, 0)">
+                        </label>
+                        <label class="cursor-pointer bg-[#fff8ee] hover:bg-amber-50 border-2 border-dashed border-[#d9b38c] rounded-xl p-3 text-center flex flex-col items-center justify-center transition">
+                            <span class="text-xl mb-1">🖼️</span>
+                            <span class="text-xs font-semibold text-[#8c3224]" id="photoLabel2">ছবি ২ নির্বাচন করুন</span>
+                            <input type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, 1)">
+                        </label>
+                        <label class="cursor-pointer bg-[#fff8ee] hover:bg-amber-50 border-2 border-dashed border-[#d9b38c] rounded-xl p-3 text-center flex flex-col items-center justify-center transition">
+                            <span class="text-xl mb-1">🖼️</span>
+                            <span class="text-xs font-semibold text-[#8c3224]" id="photoLabel3">ছবি ৩ নির্বাচন করুন</span>
+                            <input type="file" accept="image/*" class="hidden" onchange="handlePhotoUpload(event, 2)">
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Submit CTA -->
+                <div class="pt-2">
+                    <button type="submit" class="w-full bg-gradient-to-r from-[#b84a39] to-[#963324] hover:from-[#a13d2e] hover:to-[#7c271a] active:scale-[0.99] text-amber-50 font-bold text-lg py-4 px-6 rounded-2xl shadow-lg shadow-red-900/20 transition flex items-center justify-center gap-3">
+                        <span>🚲</span>
+                        <span>কার্ড প্রিভিউ দেখুন</span>
+                        <span>→</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- ===================================================================== -->
+    <!-- STEP 2: INTERACTIVE OLD DHAKA INVITATION PREVIEW (প্রিভিউ মোড)       -->
+    <!-- ===================================================================== -->
+    <div id="preview-screen" class="hidden fixed inset-0 w-full h-full bg-[#e8d5be] flex items-center justify-center overflow-hidden select-none">
+        
+        <!-- Mobile-centered App Frame (looks like an authentic digital wedding card) -->
+        <div id="card-viewport" class="relative w-full max-w-[540px] h-full bg-[#fdf5e6] shadow-2xl overflow-hidden flex flex-col justify-between border-x-2 border-[#d4b08c]">
+
+            <!-- TOP FLOATING CONTROLS -->
+            <div class="absolute top-3 left-3 right-3 z-50 flex items-center justify-between gap-2 pointer-events-none">
+                <button onclick="switchToForm()" class="pointer-events-auto bg-[#fffaf0]/95 hover:bg-white text-[#8c3224] border border-[#d9b38c] px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold shadow-md flex items-center gap-1.5 transition active:scale-95">
+                    <span>✏️</span> তথ্য এডিট করুন
+                </button>
+
+                <div class="flex items-center gap-1.5 pointer-events-auto">
+                    <!-- Music Toggle -->
+                    <button id="music-toggle-btn" onclick="toggleMusic()" title="আবহ সংগীত" class="bg-[#fffaf0]/95 hover:bg-white text-[#8c3224] border border-[#d9b38c] w-9 h-9 rounded-full shadow-md flex items-center justify-center text-base transition active:scale-95">
+                        🔇
+                    </button>
+                    <!-- Copy Link / Share -->
+                    <button onclick="shareInvitation()" class="bg-[#b84a39] hover:bg-[#9e3626] text-amber-50 px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold shadow-md flex items-center gap-1 transition active:scale-95">
+                        <span>📤</span> শেয়ার
+                    </button>
+                </div>
+            </div>
+
+            <!-- TOP CONTINUOUS HANGING MARIGOLD GARLANDS (গাঁদা ফুলের মালা) -->
+            <div class="absolute top-0 left-0 right-0 z-30 pointer-events-none overflow-hidden">
+                <svg class="w-full h-14 animate-sway" viewBox="0 0 540 56" preserveAspectRatio="none">
+                    <!-- Garlands -->
+                    <path d="M-10,0 Q65,48 135,0 Q205,48 270,0 Q335,48 405,0 Q475,48 550,0" fill="none" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/>
+                    <path d="M-10,0 Q65,48 135,0 Q205,48 270,0 Q335,48 405,0 Q475,48 550,0" fill="none" stroke="#fbbf24" stroke-width="5" stroke-dasharray="6,6"/>
+                    <!-- Hanging Tassels -->
+                    <g fill="#d97706">
+                        <circle cx="65" cy="26" r="6"/><circle cx="65" cy="36" r="4" fill="#b84a39"/>
+                        <circle cx="205" cy="26" r="6"/><circle cx="205" cy="36" r="4" fill="#b84a39"/>
+                        <circle cx="335" cy="26" r="6"/><circle cx="335" cy="36" r="4" fill="#b84a39"/>
+                        <circle cx="475" cy="26" r="6"/><circle cx="475" cy="36" r="4" fill="#b84a39"/>
+                    </g>
+                </svg>
+            </div>
+
+            <!-- HORIZONTAL PANNING STREET WORLD (10 SCENES) -->
+            <div id="street-track" class="flex h-full transition-transform duration-300 ease-out will-change-transform" style="transform: translateX(0px);">
+                
+                <!-- ==================== SCENE 1: INTRO & COUPLE TITLE ==================== -->
+                <section class="scene-panel bg-[#f8eedc] pt-14 pb-36 px-5">
+                    <!-- Old Dhaka Triple Arched Windows SVG -->
+                    <div class="w-full max-w-md mt-1">
+                        <svg viewBox="0 0 420 125" class="w-full h-auto drop-shadow-sm">
+                            <!-- Cornice Molding -->
+                            <rect x="10" y="4" width="400" height="8" rx="3" fill="#e5ccb0" stroke="#c49a76" stroke-width="1.5"/>
+                            <!-- 3 Colonial Shutter Windows -->
+                            <g transform="translate(32, 20)">
+                                <path d="M0,35 A42,35 0 0,1 84,35 L84,98 L0,98 Z" fill="#c96b59" stroke="#8c3224" stroke-width="2"/>
+                                <path d="M6,35 A36,29 0 0,1 78,35 Z" fill="#f7e3c8" stroke="#8c3224" stroke-width="1.5"/>
+                                <line x1="42" y1="6" x2="42" y2="98" stroke="#8c3224" stroke-width="2"/>
+                                <!-- Louvers -->
+                                <g stroke="#8c3224" stroke-width="1.5">
+                                    <line x1="8" y1="45" x2="36" y2="45"/><line x1="8" y1="54" x2="36" y2="54"/><line x1="8" y1="63" x2="36" y2="63"/><line x1="8" y1="72" x2="36" y2="72"/><line x1="8" y1="81" x2="36" y2="81"/>
+                                    <line x1="48" y1="45" x2="76" y2="45"/><line x1="48" y1="54" x2="76" y2="54"/><line x1="48" y1="63" x2="76" y2="63"/><line x1="48" y1="72" x2="76" y2="72"/><line x1="48" y1="81" x2="76" y2="81"/>
+                                </g>
+                            </g>
+                            <g transform="translate(168, 20)">
+                                <path d="M0,35 A42,35 0 0,1 84,35 L84,98 L0,98 Z" fill="#c96b59" stroke="#8c3224" stroke-width="2"/>
+                                <path d="M6,35 A36,29 0 0,1 78,35 Z" fill="#f7e3c8" stroke="#8c3224" stroke-width="1.5"/>
+                                <line x1="42" y1="6" x2="42" y2="98" stroke="#8c3224" stroke-width="2"/>
+                                <g stroke="#8c3224" stroke-width="1.5">
+                                    <line x1="8" y1="45" x2="36" y2="45"/><line x1="8" y1="54" x2="36" y2="54"/><line x1="8" y1="63" x2="36" y2="63"/><line x1="8" y1="72" x2="36" y2="72"/><line x1="8" y1="81" x2="36" y2="81"/>
+                                    <line x1="48" y1="45" x2="76" y2="45"/><line x1="48" y1="54" x2="76" y2="54"/><line x1="48" y1="63" x2="76" y2="63"/><line x1="48" y1="72" x2="76" y2="72"/><line x1="48" y1="81" x2="76" y2="81"/>
+                                </g>
+                            </g>
+                            <g transform="translate(304, 20)">
+                                <path d="M0,35 A42,35 0 0,1 84,35 L84,98 L0,98 Z" fill="#c96b59" stroke="#8c3224" stroke-width="2"/>
+                                <path d="M6,35 A36,29 0 0,1 78,35 Z" fill="#f7e3c8" stroke="#8c3224" stroke-width="1.5"/>
+                                <line x1="42" y1="6" x2="42" y2="98" stroke="#8c3224" stroke-width="2"/>
+                                <g stroke="#8c3224" stroke-width="1.5">
+                                    <line x1="8" y1="45" x2="36" y2="45"/><line x1="8" y1="54" x2="36" y2="54"/><line x1="8" y1="63" x2="36" y2="63"/><line x1="8" y1="72" x2="36" y2="72"/><line x1="8" y1="81" x2="36" y2="81"/>
+                                    <line x1="48" y1="45" x2="76" y2="45"/><line x1="48" y1="54" x2="76" y2="54"/><line x1="48" y1="63" x2="76" y2="63"/><line x1="48" y1="72" x2="76" y2="72"/><line x1="48" y1="81" x2="76" y2="81"/>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <!-- Decorative Floral Vine + Calligraphic Title Card -->
+                    <div class="relative w-full max-w-sm bg-[#fffaf2]/95 border-2 border-[#d49b6a] rounded-2xl p-5 text-center shadow-md my-auto">
+                        <!-- Corner Alpona Ornaments -->
+                        <div class="text-xs text-[#9e3626] font-semibold mb-2 leading-relaxed" id="disp-header-note">
+                            বিসমিল্লাহির রাহমানির রাহিম — আমাদের শুভ বিবাহ অনুষ্ঠানে আপনাদের সাদর আমন্ত্রণ
+                        </div>
+                        
+                        <div class="my-2">
+                            <h1 id="disp-groom" class="font-calligraphy text-5xl sm:text-6xl text-[#b84a39] leading-tight">রাতিন</h1>
+                            <div class="flex items-center justify-center gap-3 my-0.5">
+                                <span class="h-[1.5px] w-10 bg-[#d97706]"></span>
+                                <span class="font-serif-bn text-lg font-bold text-[#d97706]">ও</span>
+                                <span class="h-[1.5px] w-10 bg-[#d97706]"></span>
+                            </div>
+                            <h1 id="disp-bride" class="font-calligraphy text-5xl sm:text-6xl text-[#b84a39] leading-tight">টুনি</h1>
+                        </div>
+
+                        <div class="mt-3 inline-block bg-[#f9e5c9] border border-[#dba672] px-4 py-1.5 rounded-full">
+                            <p class="text-xs text-[#7a4434] font-semibold">শুভ বিবাহ</p>
+                            <p id="disp-date-text" class="font-serif-bn font-bold text-base text-[#8c3224]">২২ ফেব্রুয়ারি ২০২৭</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==================== SCENE 2: আমাদের গল্প (OUR STORY) ==================== -->
+                <section class="scene-panel bg-[#f4dcd6] pt-16 pb-36 px-5">
+                    <!-- Wall Decorative Molding -->
+                    <div class="w-full max-w-md flex justify-around opacity-85">
+                        <div class="w-24 h-20 rounded-t-full bg-[#e8bfb6] border-2 border-[#b86b5c] flex items-center justify-center">
+                            <div class="w-16 h-14 rounded-t-full border border-[#b86b5c]"></div>
+                        </div>
+                        <div class="w-24 h-20 rounded-t-full bg-[#e8bfb6] border-2 border-[#b86b5c] flex items-center justify-center">
+                            <div class="w-16 h-14 rounded-t-full border border-[#b86b5c]"></div>
+                        </div>
+                    </div>
+
+                    <!-- Framed Wall Painting Card -->
+                    <div class="w-full max-w-sm bg-[#fff8ee] border-[6px] border-[#c47a49] rounded-xl p-5 shadow-lg text-center relative my-auto">
+                        <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#b84a39] text-amber-50 text-xs font-bold px-4 py-1 rounded-full shadow">
+                            আমাদের গল্প
+                        </div>
+                        
+                        <!-- Cute Mini Illustration of Rickshaw/Tea -->
+                        <svg viewBox="0 0 220 75" class="w-44 h-16 mx-auto my-2">
+                            <rect x="10" y="10" width="200" height="55" rx="8" fill="#fdecd2"/>
+                            <!-- Sun & Old Dhaka Dome -->
+                            <circle cx="170" cy="28" r="10" fill="#fbbf24"/>
+                            <path d="M40,65 L40,42 Q55,22 70,42 L70,65 Z" fill="#d9826c"/>
+                            <path d="M85,65 L85,48 Q95,35 105,48 L105,65 Z" fill="#e09f87"/>
+                            <!-- Two Tea Cups -->
+                            <rect x="125" y="45" width="12" height="14" rx="2" fill="#b84a39"/>
+                            <rect x="145" y="45" width="12" height="14" rx="2" fill="#d97706"/>
+                            <path d="M128,40 Q131,34 128,28" stroke="#9ca3af" stroke-width="1.5" fill="none"/>
+                            <path d="M148,40 Q151,34 148,28" stroke="#9ca3af" stroke-width="1.5" fill="none"/>
+                        </svg>
+
+                        <p id="disp-story-1" class="font-serif-bn text-sm sm:text-base text-[#5c3228] leading-relaxed font-medium">
+                            প্রথম দেখা পুরান ঢাকার এক বিকেলে, চায়ের কাপে গল্প শুরু।
+                        </p>
+                        <div class="my-2 text-amber-600 text-xs">✦ ✦ ✦</div>
+                        <p id="disp-story-2" class="font-serif-bn text-sm sm:text-base text-[#5c3228] leading-relaxed font-medium">
+                            সেই থেকে একসাথে পথচলা, আজ জীবনের নতুন অধ্যায়ে পা রাখা।
+                        </p>
+                    </div>
+                </section>
+
+                <!-- ==================== SCENE 3: দিন বাকি (COUNTDOWN & BALCONY) ==================== -->
+                <section class="scene-panel bg-[#f6e3ce] pt-14 pb-36 px-5">
+                    <!-- Upper Balcony with Lady Waving -->
+                    <div class="w-full max-w-sm flex flex-col items-center mt-2">
+                        <svg viewBox="0 0 260 110" class="w-64 h-28">
+                            <!-- Balcony Arch -->
+                            <path d="M60,85 L60,35 A70,35 0 0,1 200,35 L200,85 Z" fill="#e5b899" stroke="#9e533b" stroke-width="2"/>
+                            <!-- Smiling Auntie/Sister Waving -->
+                            <circle cx="130" cy="42" r="12" fill="#f3c19d"/>
+                            <path d="M118,38 Q130,22 142,38" fill="#2d1e1b"/>
+                            <circle cx="126" cy="41" r="1.5" fill="#2d1e1b"/><circle cx="134" cy="41" r="1.5" fill="#2d1e1b"/>
+                            <path d="M126,47 Q130,51 134,47" stroke="#8c3224" stroke-width="1.5" fill="none"/>
+                            <path d="M112,75 Q130,54 148,75 Z" fill="#d97706"/>
+                            <!-- Balcony Railing -->
+                            <rect x="45" y="72" width="170" height="30" fill="#f8eedc" stroke="#8c3224" stroke-width="2"/>
+                            <g stroke="#8c3224" stroke-width="2">
+                                <line x1="65" y1="72" x2="65" y2="102"/><line x1="85" y1="72" x2="85" y2="102"/>
+                                <line x1="105" y1="72" x2="105" y2="102"/><line x1="125" y1="72" x2="125" y2="102"/>
+                                <line x1="145" y1="72" x2="145" y2="102"/><line x1="165" y1="72" x2="165" y2="102"/>
+                                <line x1="185" y1="72" x2="185" y2="102"/>
+                            </g>
+                        </svg>
+
+                        <!-- Hanging Wooden Countdown Board -->
+                        <div class="animate-sway -mt-2 bg-[#fff9ef] border-4 border-[#b86b35] rounded-2xl px-8 py-5 shadow-xl text-center relative">
+                            <!-- Hanging Ropes -->
+                            <div class="absolute -top-5 left-8 w-1 h-5 bg-[#8c4a27]"></div>
+                            <div class="absolute -top-5 right-8 w-1 h-5 bg-[#8c4a27]"></div>
+                            
+                            <div id="countdown-days-bn" class="font-calligraphy text-6xl sm:text-7xl text-[#b84a39] leading-none">
+                                ৭৫
+                            </div>
+                            <div class="font-serif-bn font-bold text-xl text-[#5c3228] mt-1">
+                                দিন বাকি
+                            </div>
+                            <p class="text-xs text-[#8c5848] mt-1">শুভ বিবাহের প্রহর গোনা শুরু!</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==================== SCENE 4: গায়ে হলুদ (GAYE HOLUD) ==================== -->
+                <section class="scene-panel bg-[#fdf0d5] pt-16 pb-36 px-5">
+                    <div class="w-full max-w-sm my-auto relative">
+                        <!-- Holud Floral Banner -->
+                        <div class="bg-[#fffaf0] border-2 border-[#f59e0b] rounded-3xl p-6 shadow-lg text-center relative">
+                            <div class="inline-flex items-center gap-1.5 bg-amber-100 text-amber-800 text-xs font-bold px-3 py-1 rounded-full mb-2">
+                                <span>🌼</span> হলুদ সন্ধ্যা
+                            </div>
+                            <h2 class="font-calligraphy text-4xl sm:text-5xl text-[#d97706] mb-3">গায়ে হলুদ</h2>
+                            <div class="h-[1px] w-24 bg-amber-300 mx-auto mb-3"></div>
+                            <p id="disp-holud" class="font-serif-bn text-sm sm:text-base text-[#5c3228] whitespace-pre-line leading-relaxed font-semibold">
+                                ১৯ ফেব্রুয়ারি ২০২৭ | বিকাল ৪টা
+                                তাজমহল কমিউনিটি সেন্টার, লালবাগ, ঢাকা
+                            </p>
+                        </div>
+
+                        <!-- Cute Kid Decorating Wall Illustration -->
+                        <svg viewBox="0 0 100 100" class="w-20 h-20 absolute -bottom-6 -left-2 drop-shadow">
+                            <!-- Ladder -->
+                            <line x1="15" y1="95" x2="25" y2="25" stroke="#8c4a27" stroke-width="3"/>
+                            <line x1="38" y1="95" x2="45" y2="25" stroke="#8c4a27" stroke-width="3"/>
+                            <line x1="18" y1="75" x2="40" y2="75" stroke="#8c4a27" stroke-width="2.5"/>
+                            <line x1="21" y1="55" x2="42" y2="55" stroke="#8c4a27" stroke-width="2.5"/>
+                            <!-- Kid -->
+                            <circle cx="32" cy="30" r="8" fill="#f3c19d"/>
+                            <path d="M25,28 Q32,18 39,28" fill="#2d1e1b"/>
+                            <rect x="25" y="38" width="14" height="20" rx="4" fill="#b84a39"/>
+                        </svg>
+                    </div>
+                </section>
+
+                <!-- ==================== SCENE 5: মেহেদি (MEHENDI) ==================== -->
+                <section class="scene-panel bg-[#e6efe4] pt-16 pb-36 px-5">
+                    <div class="w-full max-w-sm my-auto">
+                        <div class="bg-[#fffdf9] border-2 border-[#4d8b55] rounded-3xl p-6 shadow-lg text-center relative">
+                            <div class="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full mb-2">
+                                <span>🌿</span> মেহেদি রাঙা রাত
+                            </div>
+                            <h2 class="font-calligraphy text-4xl sm:text-5xl text-[#2e7d32] mb-3">মেহেদি</h2>
+                            <div class="h-[1px] w-24 bg-emerald-300 mx-auto mb-3"></div>
+                            <p id="disp-mehendi" class="font-serif-bn text-sm sm:text-base text-[#3b4d3b] whitespace-pre-line leading-relaxed font-semibold">
+                                ২০ ফেব্রুয়ারি ২০২৭ | সন্ধ্যা ৬টা
+                                নিজ বাসভবন, ওয়ারী, পুরান ঢাকা
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==================== SCENE 6: আকদ (AKD) ==================== -->
+                <section class="scene-panel bg-[#f7e5cf] pt-16 pb-36 px-5">
+                    <div class="w-full max-w-sm my-auto">
+                        <!-- Mughal Arch Plaque -->
+                        <div class="bg-gradient-to-b from-[#f3d1a4] to-[#fae8cf] border-4 border-[#b87a3d] rounded-t-full rounded-b-2xl p-7 pt-10 shadow-lg text-center">
+                            <div class="text-xs font-bold text-[#8c3224] tracking-wider mb-1">॥ শুভ বিবাহ বন্ধন ॥</div>
+                            <h2 class="font-calligraphy text-4xl sm:text-5xl text-[#8c3224] mb-3">আকদ</h2>
+                            <div class="h-[1.5px] w-24 bg-[#b87a3d] mx-auto mb-3"></div>
+                            <p id="disp-akd" class="font-serif-bn text-sm sm:text-base text-[#4a2c2a] whitespace-pre-line leading-relaxed font-semibold">
+                                ২১ ফেব্রুয়ারি ২০২৭ | বাদ আসর
+                                তারা মসজিদ সংলগ্ন কনভেনশন হল
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==================== SCENE 7: রিসেপশন (RECEPTION) ==================== -->
+                <section class="scene-panel bg-[#f5dfd9] pt-16 pb-36 px-5">
+                    <div class="w-full max-w-sm my-auto">
+                        <!-- Tapestry Banner -->
+                        <div class="bg-[#fffaf4] border-2 border-[#b84a39] rounded-2xl p-6 shadow-lg text-center relative">
+                            <div class="absolute -top-3 left-6 right-6 h-2 bg-[#b84a39] rounded-full"></div>
+                            <div class="inline-flex items-center gap-1.5 bg-red-100 text-[#9e3626] text-xs font-bold px-3 py-1 rounded-full mb-2">
+                                <span>🥂</span> প্রীতিভোজ
+                            </div>
+                            <h2 class="font-calligraphy text-4xl sm:text-5xl text-[#b84a39] mb-3">রিসেপশন</h2>
+                            <div class="h-[1px] w-24 bg-red-300 mx-auto mb-3"></div>
+                            <p id="disp-reception" class="font-serif-bn text-sm sm:text-base text-[#4a2c2a] whitespace-pre-line leading-relaxed font-semibold">
+                                ২২ ফেব্রুয়ারি ২০২৭ | সন্ধ্যা ৭টা
+                                সেনাকুঞ্জ কনভেনশন হল, ঢাকা
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==================== SCENE 8: চা-ওয়ালা (OLD DHAKA TEA STALL) ==================== -->
+                <section class="scene-panel bg-[#f8eedc] pt-14 pb-36 px-4">
+                    <div class="w-full max-w-sm my-auto flex flex-col items-center">
+                        <!-- Illustrated Tea Stall Booth -->
+                        <svg viewBox="0 0 320 220" class="w-full max-w-[310px] h-auto drop-shadow-md">
+                            <!-- Awning Roof -->
+                            <path d="M20,45 L300,45 L312,72 L8,72 Z" fill="#c96b59" stroke="#8c3224" stroke-width="2"/>
+                            <path d="M20,45 L300,45 L285,20 L35,20 Z" fill="#e5a96c" stroke="#8c3224" stroke-width="2"/>
+                            <!-- Signboard -->
+                            <rect x="95" y="10" width="130" height="30" rx="6" fill="#fff8ee" stroke="#8c3224" stroke-width="2"/>
+                            <text x="160" y="31" text-anchor="middle" font-family="Galada, cursive" font-size="19" fill="#b84a39">চা-ওয়ালা</text>
+
+                            <!-- Booth Interior -->
+                            <rect x="26" y="72" width="268" height="135" fill="#f3d6b3" stroke="#8c3224" stroke-width="2"/>
+                            
+                            <!-- Brass Tea Samovar / Kettle on Left -->
+                            <ellipse cx="75" cy="128" rx="22" ry="26" fill="#d97706" stroke="#8c3224" stroke-width="2"/>
+                            <rect x="65" y="96" width="20" height="10" rx="3" fill="#f59e0b" stroke="#8c3224" stroke-width="1.5"/>
+                            <!-- Steam -->
+                            <path class="steam-1" d="M70,90 Q66,80 72,72" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                            <path class="steam-2" d="M80,90 Q84,80 78,72" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+                            <!-- Smiling Tea Vendor (Cha-wala Mama) -->
+                            <circle cx="195" cy="105" r="18" fill="#eab38f" stroke="#8c3224" stroke-width="1.5"/>
+                            <!-- Cap / Hair -->
+                            <path d="M177,100 Q195,82 213,100 Z" fill="#fffaf0" stroke="#8c3224" stroke-width="1.5"/>
+                            <!-- Eyes & Big Smile -->
+                            <circle cx="189" cy="104" r="2" fill="#3b231e"/>
+                            <circle cx="201" cy="104" r="2" fill="#3b231e"/>
+                            <path d="M188,111 Q195,118 202,111" stroke="#8c3224" stroke-width="2" fill="none"/>
+                            <!-- Body -->
+                            <path d="M165,152 Q195,122 225,152 Z" fill="#fff8ee" stroke="#8c3224" stroke-width="1.5"/>
+                            <!-- Holding Tea Cup -->
+                            <rect x="152" y="128" width="14" height="16" rx="2" fill="#b84a39"/>
+                            <path class="steam-3" d="M159,124 Q155,114 161,106" stroke="#ffffff" stroke-width="2" fill="none"/>
+
+                            <!-- Counter Table -->
+                            <rect x="18" y="150" width="284" height="58" rx="4" fill="#c47a49" stroke="#8c3224" stroke-width="2"/>
+                            <rect x="30" y="160" width="260" height="38" rx="3" fill="#de9c6b"/>
+                        </svg>
+
+                        <!-- Special Treat Message Bubble -->
+                        <div class="bg-[#fffaf0] border-2 border-[#d97706] rounded-2xl px-4 py-3 text-center shadow-md -mt-2 max-w-xs">
+                            <p id="disp-tea-note" class="font-serif-bn text-xs sm:text-sm font-bold text-[#7c2d12]">
+                                গরম মালাই চা ও পুরান ঢাকার ঐতিহ্যবাহী বাকরখানি নিয়ে অপেক্ষায় আছি!
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==================== SCENE 9: ফটো স্টুডিও (COUPLE GALLERY) ==================== -->
+                <section class="scene-panel bg-[#f6e6d4] pt-16 pb-36 px-4">
+                    <div class="w-full max-w-sm my-auto">
+                        <!-- Photo Studio Storefront Header -->
+                        <div class="bg-[#c96b59] border-2 border-[#8c3224] rounded-t-2xl py-2 px-4 text-center shadow">
+                            <h2 class="font-calligraphy text-3xl text-amber-50">ফটো স্টুডিও — আমাদের ছবি</h2>
+                        </div>
+
+                        <!-- Polaroid Grid -->
+                        <div class="bg-[#fff9ef] border-x-2 border-b-2 border-[#c47a49] rounded-b-2xl p-4 shadow-lg">
+                            <div class="grid grid-cols-3 gap-2.5 items-center">
+                                <!-- Photo 1 -->
+                                <div class="bg-white p-1.5 pb-4 rounded shadow border border-amber-200 -rotate-2">
+                                    <div id="gallery-slot-0" class="w-full aspect-square bg-[#fdecd2] rounded overflow-hidden flex items-center justify-center">
+                                        <!-- Default Illustrated Couple Frame 1 -->
+                                        <svg viewBox="0 0 100 100" class="w-full h-full">
+                                            <rect width="100" height="100" fill="#fde6c4"/>
+                                            <circle cx="38" cy="42" r="11" fill="#eab38f"/>
+                                            <circle cx="62" cy="45" r="10" fill="#f3c19d"/>
+                                            <path d="M24,85 Q38,55 52,85 Z" fill="#fffaf0"/>
+                                            <path d="M48,85 Q62,56 76,85 Z" fill="#b84a39"/>
+                                            <text x="50" y="20" text-anchor="middle" font-size="12" fill="#b84a39">❤️</text>
+                                        </svg>
+                                    </div>
+                                </div>
+
+                                <!-- Photo 2 (Center Larger) -->
+                                <div class="bg-white p-1.5 pb-4 rounded shadow-md border border-amber-300 scale-105 z-10">
+                                    <div id="gallery-slot-1" class="w-full aspect-square bg-[#fbd5c8] rounded overflow-hidden flex items-center justify-center">
+                                        <svg viewBox="0 0 100 100" class="w-full h-full">
+                                            <rect width="100" height="100" fill="#fad2c3"/>
+                                            <circle cx="40" cy="40" r="11" fill="#eab38f"/>
+                                            <circle cx="62" cy="43" r="10" fill="#f3c19d"/>
+                                            <path d="M25,85 Q40,54 54,85 Z" fill="#d97706"/>
+                                            <path d="M47,85 Q62,55 77,85 Z" fill="#9e3626"/>
+                                            <text x="50" y="20" text-anchor="middle" font-size="12" fill="#9e3626">✨</text>
+                                        </svg>
+                                    </div>
+                                </div>
+
+                                <!-- Photo 3 -->
+                                <div class="bg-white p-1.5 pb-4 rounded shadow border border-amber-200 rotate-2">
+                                    <div id="gallery-slot-2" class="w-full aspect-square bg-[#e2ece4] rounded overflow-hidden flex items-center justify-center">
+                                        <svg viewBox="0 0 100 100" class="w-full h-full">
+                                            <rect width="100" height="100" fill="#dfece2"/>
+                                            <circle cx="38" cy="42" r="11" fill="#eab38f"/>
+                                            <circle cx="62" cy="45" r="10" fill="#f3c19d"/>
+                                            <path d="M24,85 Q38,55 52,85 Z" fill="#2e7d32"/>
+                                            <path d="M48,85 Q62,56 76,85 Z" fill="#f59e0b"/>
+                                            <text x="50" y="20" text-anchor="middle" font-size="12" fill="#2e7d32">🌼</text>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-center text-xs text-[#8c5848] mt-3 font-medium">স্মৃতির ফ্রেমে আমাদের কিছু সুন্দর মুহূর্ত</p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- ================================================================= -->
+            <!-- FIXED FOREGROUND HERO: COUPLE RIDING BICYCLE ON BRICK STREET      -->
+            <!-- ================================================================= -->
+            <div class="absolute bottom-0 left-0 right-0 z-20 pointer-events-none flex flex-col items-center">
+                
+                <!-- Couple on Vintage Bicycle SVG -->
+                <div id="bicycle-hero" class="couple-bobbing -mb-3 z-20 drop-shadow-md">
+                    <svg viewBox="0 0 240 165" class="w-56 sm:w-64 h-auto">
+                        <!-- Rear Wheel -->
+                        <g id="wheel-rear" transform="translate(65, 125)">
+                            <circle cx="0" cy="0" r="28" fill="none" stroke="#3b231e" stroke-width="3.5"/>
+                            <circle cx="0" cy="0" r="24" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+                            <g id="spokes-rear" stroke="#6b7280" stroke-width="1.2">
+                                <line x1="-24" y1="0" x2="24" y2="0"/>
+                                <line x1="0" y1="-24" x2="0" y2="24"/>
+                                <line x1="-17" y1="-17" x2="17" y2="17"/>
+                                <line x1="-17" y1="17" x2="17" y2="-17"/>
+                            </g>
+                            <circle cx="0" cy="0" r="4" fill="#b84a39"/>
+                        </g>
+
+                        <!-- Front Wheel -->
+                        <g id="wheel-front" transform="translate(178, 125)">
+                            <circle cx="0" cy="0" r="28" fill="none" stroke="#3b231e" stroke-width="3.5"/>
+                            <circle cx="0" cy="0" r="24" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+                            <g id="spokes-front" stroke="#6b7280" stroke-width="1.2">
+                                <line x1="-24" y1="0" x2="24" y2="0"/>
+                                <line x1="0" y1="-24" x2="0" y2="24"/>
+                                <line x1="-17" y1="-17" x2="17" y2="17"/>
+                                <line x1="-17" y1="17" x2="17" y2="-17"/>
+                            </g>
+                            <circle cx="0" cy="0" r="4" fill="#b84a39"/>
+                        </g>
+
+                        <!-- Bicycle Frame -->
+                        <g stroke="#292524" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <!-- Rear Carrier -->
+                            <line x1="42" y1="92" x2="88" y2="92" stroke="#78350f" stroke-width="4"/>
+                            <line x1="50" y1="92" x2="65" y2="125"/>
+                            <!-- Main Diamond Frame -->
+                            <polyline points="65,125 95,88 155,88 115,125 65,125"/>
+                            <line x1="95" y1="88" x2="115" y2="125"/>
+                            <!-- Fork & Handlebar -->
+                            <line x1="152" y1="74" x2="178" y2="125"/>
+                            <path d="M144,72 Q154,68 162,74" stroke="#44403c" stroke-width="3.5"/>
+                        </g>
+
+                        <!-- Front Marigold Basket -->
+                        <path d="M168,84 L188,84 L184,102 L172,102 Z" fill="#d97706" stroke="#78350f" stroke-width="1.5"/>
+                        <circle cx="174" cy="82" r="4" fill="#fbbf24"/>
+                        <circle cx="182" cy="82" r="4" fill="#f59e0b"/>
+                        <circle cx="178" cy="79" r="4" fill="#ef4444"/>
+
+                        <!-- BRIDE (Graceful Traditional Bengali Saree, Jewelry, Gajra & Serene Smile) -->
+                        <g id="bride-char">
+                            <!-- Flowing Maroon/Red Saree Anchla / Pallu with Gold Zari -->
+                            <path class="animate-flutter" d="M52,60 Q24,58 10,76 Q18,86 30,82 Q42,78 56,74 Z" fill="#991b1b" stroke="#7f1d1d" stroke-width="1"/>
+                            <path class="animate-flutter" d="M12,76 Q22,82 32,79" stroke="#fbbf24" stroke-width="2" fill="none"/>
+                            <circle cx="12" cy="79" r="1.5" fill="#fbbf24"/>
+                            <circle cx="19" cy="82" r="1.5" fill="#fbbf24"/>
+                            <circle cx="26" cy="81" r="1.5" fill="#fbbf24"/>
+
+                            <!-- Draped Saree Skirt & Blouse Sitting Gracefully on Carrier -->
+                            <path d="M53,55 Q68,51 79,63 L83,104 L47,104 Q46,82 53,55 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1.2"/>
+                            <!-- Saree Pleats & Gold Zari Border -->
+                            <path d="M47,101 L83,101" stroke="#fbbf24" stroke-width="2.6"/>
+                            <path d="M56,57 L74,94" stroke="#fbbf24" stroke-width="2.2"/>
+                            <path d="M62,68 L78,96" stroke="#fcd34d" stroke-width="1.2" opacity="0.85"/>
+                            <!-- Golden Blouse Trim -->
+                            <path d="M56,55 Q68,53 77,62" stroke="#fbbf24" stroke-width="1.8" fill="none"/>
+
+                            <!-- Graceful Back Hair Braid / Bun with Marigold Gajra -->
+                            <path d="M55,39 Q46,46 50,58" stroke="#1c1917" stroke-width="6.5" stroke-linecap="round" fill="none"/>
+                            <circle cx="54" cy="41" r="7.5" fill="#1c1917"/>
+                            <!-- Marigold Gajra Flowers on Bun -->
+                            <circle cx="49" cy="37" r="2.6" fill="#fbbf24"/>
+                            <circle cx="47" cy="41" r="2.8" fill="#f59e0b"/>
+                            <circle cx="49" cy="45" r="2.6" fill="#fbbf24"/>
+                            <circle cx="53" cy="47" r="2.4" fill="#ef4444"/>
+
+                            <!-- Bride Head -->
+                            <circle cx="66" cy="42" r="10.2" fill="#f5c6a5" stroke="#c88a65" stroke-width="0.8"/>
+                            <!-- Neatly Styled Front Hair & Tikli -->
+                            <path d="M56,40 Q62,29 75,35 Q71,33 65,35 Q59,37 56,40 Z" fill="#1c1917"/>
+                            <circle cx="71" cy="34" r="1.5" fill="#fbbf24"/>
+
+                            <!-- Expressive Eye, Eyebrow & Serene Smile -->
+                            <path d="M68,39 Q71,37.5 74,39" stroke="#3b231e" stroke-width="1.1" fill="none"/>
+                            <path d="M69,42 Q71.5,40.5 74,42" stroke="#1c1917" stroke-width="1.3" fill="none"/>
+                            <!-- Red Bindi -->
+                            <circle cx="73.5" cy="39.5" r="1.2" fill="#dc2626"/>
+                            <!-- Delicate Nath (Nose Ring) -->
+                            <circle cx="75.2" cy="43.5" r="1.5" fill="none" stroke="#fbbf24" stroke-width="1.1"/>
+                            <!-- Gentle Smile -->
+                            <path d="M69.5,46.5 Q72,48.8 74.5,46.2" stroke="#9f1239" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+
+                            <!-- Jhumka Earring -->
+                            <circle cx="61" cy="46" r="1.8" fill="#fbbf24"/>
+                            <path d="M59.5,48 L62.5,48 L61,52 Z" fill="#f59e0b"/>
+
+                            <!-- Gold Necklace -->
+                            <path d="M62,51 Q67,55 73,51" stroke="#fbbf24" stroke-width="1.6" fill="none"/>
+
+                            <!-- Graceful Arm & Bangles (Churi) Reaching Toward Groom -->
+                            <path d="M68,61 Q84,60 97,56" stroke="#f5c6a5" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+                            <!-- Golden Bangles on Wrist -->
+                            <line x1="89" y1="56.5" x2="90.5" y2="60" stroke="#fbbf24" stroke-width="1.5"/>
+                            <line x1="92" y1="56" x2="93.5" y2="59.5" stroke="#ef4444" stroke-width="1.5"/>
+                            <line x1="94.5" y1="55.5" x2="96" y2="59" stroke="#fbbf24" stroke-width="1.5"/>
+                        </g>
+
+                        <!-- GROOM (Pedaling Bicycle) -->
+                        <g id="groom-char">
+                            <!-- Groom Legs -->
+                            <path d="M104,88 L112,108 L115,124" stroke="#f5f5f4" stroke-width="6" stroke-linecap="round" fill="none"/>
+                            <!-- Cream Panjabi -->
+                            <path d="M94,50 Q112,46 124,58 L122,92 L92,92 Z" fill="#fffbeb" stroke="#d6d3d1" stroke-width="1.2"/>
+                            <!-- Red Uttoriyo (Scarf) Fluttering -->
+                            <path class="animate-flutter" d="M96,52 Q76,55 68,66 Q82,68 100,60 Z" fill="#dc2626"/>
+                            <path d="M104,52 L114,86" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+                            <!-- Groom Head & Hair -->
+                            <circle cx="110" cy="36" r="10.5" fill="#eab38f"/>
+                            <path d="M100,34 Q110,20 121,33 Q114,28 100,34 Z" fill="#1c1917"/>
+                            <!-- Happy Expression -->
+                            <circle cx="115" cy="35" r="1.3" fill="#1c1917"/>
+                            <path d="M113,40 Q116,42 118,40" stroke="#7f1d1d" stroke-width="1.3" fill="none"/>
+                            <!-- Groom Arm reaching Handlebar -->
+                            <path d="M114,58 L136,68 L152,72" stroke="#fffbeb" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+                            <circle cx="152" cy="72" r="3" fill="#eab38f"/>
+                        </g>
+                    </svg>
+                </div>
+
+                <!-- Terracotta Brick Street & Bottom Navigation Bar -->
+                <div class="brick-road w-full h-24 sm:h-28 flex flex-col items-center justify-end pb-3 px-4 pointer-events-auto">
+                    <!-- Navigation Controls + Progress Dots -->
+                    <div class="bg-[#fffaf0]/95 backdrop-blur-sm border border-[#d9b38c] rounded-full px-3 py-1.5 shadow-lg flex items-center gap-3">
+                        <button onclick="prevScene()" id="btn-prev" class="w-8 h-8 rounded-full bg-[#f3dfc1] hover:bg-amber-200 text-[#8c3224] font-bold flex items-center justify-center disabled:opacity-40 transition active:scale-90">
+                            ‹
+                        </button>
+                        
+                        <div class="flex flex-col items-center">
+                            <span id="scene-indicator-text" class="text-[11px] font-bold text-[#8c3224]">
+                                স্ক্রল বা সোয়াইপ করে এগিয়ে যান (১ / ১০)
+                            </span>
+                            <div id="progress-dots" class="flex gap-1 mt-1"></div>
+                        </div>
+
+                        <button onclick="nextScene()" id="btn-next" class="w-8 h-8 rounded-full bg-[#b84a39] hover:bg-[#9e3626] text-amber-50 font-bold flex items-center justify-center disabled:opacity-40 transition active:scale-90">
+                            ›
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- ===================================================================== -->
+    <!-- GUEST WISH MODAL (শুভকামনা লেখার পপআপ)                              -->
+    <!-- ===================================================================== -->
+    <div id="wish-modal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-[#fffaf2] border-2 border-[#b84a39] rounded-3xl max-w-sm w-full p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b border-[#ead2b7] pb-2">
+                <h3 class="font-calligraphy text-2xl text-[#b84a39]">বর-কনেকে চিঠি লিখুন</h3>
+                <button onclick="closeWishModal()" class="text-gray-500 hover:text-red-700 text-xl font-bold px-2">×</button>
+            </div>
+            <div class="space-y-3">
+                <div>
+                    <label class="block text-xs font-bold mb-1">আপনার নাম</label>
+                    <input type="text" id="guestNameInput" placeholder="যেমন: রাফি ও মিতু" class="bn-input text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold mb-1">শুভকামনা বার্তা</label>
+                    <textarea id="guestMsgInput" rows="3" placeholder="আপনার দোয়া ও শুভকামনা লিখুন..." class="bn-input text-sm"></textarea>
+                </div>
+            </div>
+            <div class="flex gap-2 pt-1">
+                <button onclick="closeWishModal()" class="flex-1 bg-stone-200 hover:bg-stone-300 text-stone-700 font-semibold py-2.5 rounded-xl text-sm">বাতিল</button>
+                <button onclick="submitGuestWish()" class="flex-1 bg-[#b84a39] hover:bg-[#9e3626] text-white font-bold py-2.5 rounded-xl text-sm shadow">পোস্ট করুন</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification (No alert() used!) -->
+    <div id="toast-box" class="fixed bottom-28 left-1/2 -translate-x-1/2 z-50 bg-[#4a2c2a] text-amber-50 text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-full shadow-xl opacity-0 pointer-events-none transition-opacity duration-300">
+        বার্তা কপি করা হয়েছে!
+    </div>
+
+    <script>
+        // =========================================================================
+        // STATE & INITIALIZATION
+        // =========================================================================
+        const TOTAL_SCENES = 9;
+        let currentScene = 0;
+        let wheelAngle = 0;
+        let uploadedPhotos = [null, null, null];
+        let isMusicPlaying = false;
+        let melodyLoop = null;
+
+        // Set default date in form (approx 65 days from current date)
+        window.addEventListener('DOMContentLoaded', () => {
+            const futureDate = new Date();
+            futureDate.setDate(futureDate.getDate() + 68);
+            const isoStr = futureDate.toISOString().split('T')[0];
+            document.getElementById('weddingDateISO').value = isoStr;
+            renderProgressDots();
+        });
+
+        // Convert English digits to Bengali digits
+        function toBengaliDigits(num) {
+            const bnDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+            return String(num).replace(/\d/g, d => bnDigits[d]);
+        }
+
+        // Toast Helper
+        function showToast(msg) {
+            const toast = document.getElementById('toast-box');
+            toast.textContent = msg;
+            toast.classList.remove('opacity-0');
+            setTimeout(() => toast.classList.add('opacity-0'), 2400);
+        }
+
+        // =========================================================================
+        // STEP 1: FORM HANDLERS
+        // =========================================================================
+        function fillDemoData() {
+            document.getElementById('groomName').value = 'রাতিন';
+            document.getElementById('brideName').value = 'টুনি';
+            document.getElementById('weddingDateText').value = '২২ ফেব্রুয়ারি ২০২৭';
+            document.getElementById('inviteHeaderNote').value = 'বিসমিল্লাহির রাহমানির রাহিম — আমাদের শুভ বিবাহ অনুষ্ঠানে আপনাদের সাদর আমন্ত্রণ';
+            document.getElementById('storyLine1').value = 'প্রথম দেখা পুরান ঢাকার এক বিকেলে, চায়ের কাপে গল্প শুরু।';
+            document.getElementById('storyLine2').value = 'সেই থেকে একসাথে পথচলা, আজ জীবনের নতুন অধ্যায়ে পা রাখা।';
+            document.getElementById('eventHolud').value = '১৯ ফেব্রুয়ারি ২০২৭ | বিকাল ৪টা\nতাজমহল কমিউনিটি সেন্টার, লালবাগ, ঢাকা';
+            document.getElementById('eventMehendi').value = '২০ ফেব্রুয়ারি ২০২৭ | সন্ধ্যা ৬টা\nনিজ বাসভবন, ওয়ারী, পুরান ঢাকা';
+            document.getElementById('eventAkd').value = '২১ ফেব্রুয়ারি ২০২৭ | বাদ আসর\nতারা মসজিদ সংলগ্ন কনভেনশন হল';
+            document.getElementById('eventReception').value = '২২ ফেব্রুয়ারি ২০২৭ | সন্ধ্যা ৭টা\nসেনাকুঞ্জ কনভেনশন হল, ঢাকা';
+            document.getElementById('teaNote').value = 'গরম মালাই চা ও পুরান ঢাকার ঐতিহ্যবাহী বাকরখানি নিয়ে অপেক্ষায় আছি!';
+            showToast('✨ ডেমো তথ্য পূরণ করা হয়েছে!');
+        }
+
+        function handlePhotoUpload(event, slotIndex) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                uploadedPhotos[slotIndex] = e.target.result;
+                document.getElementById(`photoLabel${slotIndex + 1}`).textContent = '✅ ছবি যুক্ত হয়েছে';
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            populateInvitationData();
+            document.getElementById('form-screen').classList.add('hidden');
+            document.getElementById('preview-screen').classList.remove('hidden');
+            goToScene(0);
+        }
+
+        function switchToForm() {
+            document.getElementById('preview-screen').classList.add('hidden');
+            document.getElementById('form-screen').classList.remove('hidden');
+            if (isMusicPlaying) toggleMusic();
+        }
+
+        function populateInvitationData() {
+            document.getElementById('disp-groom').textContent = document.getElementById('groomName').value || 'রাতিন';
+            document.getElementById('disp-bride').textContent = document.getElementById('brideName').value || 'টুনি';
+            document.getElementById('disp-date-text').textContent = document.getElementById('weddingDateText').value || '২২ ফেব্রুয়ারি ২০২৭';
+            document.getElementById('disp-header-note').textContent = document.getElementById('inviteHeaderNote').value;
+            
+            document.getElementById('disp-story-1').textContent = document.getElementById('storyLine1').value;
+            document.getElementById('disp-story-2').textContent = document.getElementById('storyLine2').value;
+            
+            document.getElementById('disp-holud').textContent = document.getElementById('eventHolud').value;
+            document.getElementById('disp-mehendi').textContent = document.getElementById('eventMehendi').value;
+            document.getElementById('disp-akd').textContent = document.getElementById('eventAkd').value;
+            document.getElementById('disp-reception').textContent = document.getElementById('eventReception').value;
+            document.getElementById('disp-tea-note').textContent = document.getElementById('teaNote').value;
+
+            // Calculate Countdown Days
+            const targetVal = document.getElementById('weddingDateISO').value;
+            if (targetVal) {
+                const targetDate = new Date(targetVal);
+                const today = new Date();
+                const diffTime = targetDate - today;
+                const diffDays = Math.max(0, Math.ceil(diffTime / (1000 * 60 * 60 * 24)));
+                document.getElementById('countdown-days-bn').textContent = toBengaliDigits(diffDays);
+            }
+
+            // Populate Uploaded Photos if any
+            uploadedPhotos.forEach((dataUrl, idx) => {
+                if (dataUrl) {
+                    const slot = document.getElementById(`gallery-slot-${idx}`);
+                    slot.innerHTML = `<img src="${dataUrl}" alt="Couple Photo ${idx+1}" class="w-full h-full object-cover">`;
+                }
+            });
+        }
+
+        // =========================================================================
+        // STEP 2: HORIZONTAL PANNING, WHEEL ROTATION & GESTURE NAVIGATION
+        // =========================================================================
+        function renderProgressDots() {
+            const container = document.getElementById('progress-dots');
+            container.innerHTML = '';
+            for (let i = 0; i < TOTAL_SCENES; i++) {
+                const dot = document.createElement('button');
+                dot.onclick = () => goToScene(i);
+                dot.className = `h-1.5 rounded-full transition-all ${i === currentScene ? 'w-4 bg-[#b84a39]' : 'w-1.5 bg-[#d9b38c]'}`;
+                container.appendChild(dot);
+            }
+        }
+
+        function goToScene(index) {
+            const prev = currentScene;
+            currentScene = Math.max(0, Math.min(TOTAL_SCENES - 1, index));
+            
+            const viewport = document.getElementById('card-viewport');
+            const panelWidth = viewport.clientWidth;
+            const track = document.getElementById('street-track');
+            track.style.transform = `translateX(-${currentScene * panelWidth}px)`;
+
+            // Spin Bicycle Wheels based on movement direction
+            const delta = currentScene - prev;
+            wheelAngle += (delta !== 0 ? delta * 180 : 90);
+            document.getElementById('spokes-rear').setAttribute('transform', `rotate(${wheelAngle})`);
+            document.getElementById('spokes-front').setAttribute('transform', `rotate(${wheelAngle})`);
+
+            // Update Indicator Text & Buttons
+            document.getElementById('scene-indicator-text').textContent = 
+                `স্ক্রল বা সোয়াইপ করে এগিয়ে যান (${toBengaliDigits(currentScene + 1)} / ${toBengaliDigits(TOTAL_SCENES)})`;
+            document.getElementById('btn-prev').disabled = currentScene === 0;
+            document.getElementById('btn-next').disabled = currentScene === TOTAL_SCENES - 1;
+            renderProgressDots();
+        }
+
+        function nextScene() {
+            if (currentScene < TOTAL_SCENES - 1) goToScene(currentScene + 1);
+        }
+
+        function prevScene() {
+            if (currentScene > 0) goToScene(currentScene - 1);
+        }
+
+        // Recalculate position on window resize
+        window.addEventListener('resize', () => {
+            if (!document.getElementById('preview-screen').classList.contains('hidden')) {
+                goToScene(currentScene);
+            }
+        });
+
+        // Mouse Wheel Scroll (Vertical or Horizontal) maps to Street Panning
+        let wheelCooldown = false;
+        document.getElementById('card-viewport').addEventListener('wheel', (e) => {
+            if (wheelCooldown) return;
+            const dominantDelta = Math.abs(e.deltaY) > Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+            if (Math.abs(dominantDelta) > 15) {
+                wheelCooldown = true;
+                if (dominantDelta > 0) nextScene();
+                else prevScene();
+                setTimeout(() => { wheelCooldown = false; }, 380);
+            }
+        }, { passive: true });
+
+        // Touch Swipe Support (Left/Right or Up/Down)
+        let touchStartX = 0;
+        let touchStartY = 0;
+        const viewportEl = document.getElementById('card-viewport');
+
+        viewportEl.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+            touchStartY = e.changedTouches[0].screenY;
+        }, { passive: true });
+
+        viewportEl.addEventListener('touchend', (e) => {
+            const dx = e.changedTouches[0].screenX - touchStartX;
+            const dy = e.changedTouches[0].screenY - touchStartY;
+            if (Math.abs(dx) > 40 || Math.abs(dy) > 40) {
+                if (Math.abs(dx) >= Math.abs(dy)) {
+                    if (dx < 0) nextScene();
+                    else prevScene();
+                } else {
+                    if (dy < 0) nextScene();
+                    else prevScene();
+                }
+            }
+        }, { passive: true });
+
+        // Keyboard Arrow Navigation
+        window.addEventListener('keydown', (e) => {
+            if (document.getElementById('preview-screen').classList.contains('hidden')) return;
+            if (e.key === 'ArrowRight' || e.key === 'ArrowDown') nextScene();
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') prevScene();
+        });
+
+        function shareInvitation() {
+            const groom = document.getElementById('disp-groom').textContent;
+            const bride = document.getElementById('disp-bride').textContent;
+            const dateTxt = document.getElementById('disp-date-text').textContent;
+            const shareText = `${groom} ও ${bride}-এর শুভ বিবাহের নিমন্ত্রণ! তারিখ: ${dateTxt}`;
+            
+            const tempInput = document.createElement('input');
+            tempInput.value = shareText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast('📋 আমন্ত্রণ বার্তা ক্লিপবোর্ডে কপি হয়েছে!');
+        }
+
+        // =========================================================================
+        // GENTLE FESTIVE MELODY USING TONE.JS (NO EXTERNAL AUDIO URLS)
+        // =========================================================================
+        async function toggleMusic() {
+            const btn = document.getElementById('music-toggle-btn');
+            if (!isMusicPlaying) {
+                try {
+                    await Tone.start();
+                    const synth = new Tone.PolySynth(Tone.Synth, {
+                        oscillator: { type: 'sine' },
+                        envelope: { attack: 0.08, decay: 0.3, sustain: 0.2, release: 0.8 }
+                    }).toDestination();
+                    synth.volume.value = -14;
+
+                    // Playful Bengali Folk / Shehnai-inspired Pentatonic Notes
+                    const notes = ['C4', 'E4', 'G4', 'A4', 'G4', 'E4', 'D4', 'E4', 'G4', 'C5', 'A4', 'G4'];
+                    let step = 0;
+                    melodyLoop = new Tone.Loop((time) => {
+                        synth.triggerAttackRelease(notes[step % notes.length], '8n', time);
+                        step++;
+                    }, '4n').start(0);
+
+                    Tone.Transport.bpm.value = 115;
+                    Tone.Transport.start();
+                    isMusicPlaying = true;
+                    btn.textContent = '🔊';
+                    showToast('🎶 আবহ সংগীত চালু হয়েছে');
+                } catch (err) {
+                    console.error(err);
+                }
+            } else {
+                Tone.Transport.stop();
+                if (melodyLoop) melodyLoop.dispose();
+                isMusicPlaying = false;
+                btn.textContent = '🔇';
+            }
+        }
+    </script>
+</body>
+</html>
